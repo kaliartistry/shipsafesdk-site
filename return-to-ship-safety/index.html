@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>What Is Return-to-Ship Safety? | ShipSafe SDK</title>
-  <meta name="description" content="Return-to-Ship Safety helps cruise-line passenger apps show whether guests still have enough walking time to get back to the ship, even when connectivity is limited.">
-  <meta property="og:title" content="What Is Return-to-Ship Safety?">
-  <meta property="og:description" content="ShipSafe SDK adds offline walking ETA and smart return-alert intelligence to existing cruise-line passenger apps.">
+  <title>What Is Return-to-Ship Timing? | ShipSafe SDK</title>
+  <meta name="description" content="ShipSafe SDK is in testing. While the app is open, Return-to-Ship Timing can provide walking-time estimates to help a cruise-line passenger app show when to head back to the ship.">
+  <meta property="og:title" content="What Is Return-to-Ship Timing?">
+  <meta property="og:description" content="ShipSafe SDK is in testing. While the app is open, Return-to-Ship Timing can provide walking-time estimates to help a cruise-line passenger app show when to head back to the ship.">
   <meta property="og:image" content="https://shipsafesdk.com/assets/logo.png">
   <meta property="og:url" content="https://shipsafesdk.com/return-to-ship-safety/">
   <meta property="og:type" content="website">
@@ -46,7 +46,7 @@
         <span>ShipSafe</span><span class="sdk-tag">SDK</span>
       </a>
       <nav class="nav-links" id="navLinks">
-        <a href="/return-to-ship-safety/">Return-to-Ship Safety</a>
+        <a href="/return-to-ship-safety/">Return-to-Ship Timing</a>
         <a href="/#how-it-works">How It Works</a>
         <a href="/gotime/">GoTime</a>
         <a href="/#field-test">Field Test</a>
@@ -58,17 +58,18 @@
     </div>
   </header>
 
+  <div class="site-testing-banner" role="note" style="display: block; margin: 0; padding: 16px 24px; background: #eaf4fb; color: #10243a; border-top: 1px solid #c5dcea; border-bottom: 1px solid #c5dcea; font-size: 15px; line-height: 1.5; font-weight: 500; text-align: center;">ShipSafe SDK is in testing. Guests' apps display its estimates and alerts while the app is open. ShipSafe is an advisory tool; passengers should always follow the cruise line's official instructions.</div>
   <section class="hero" style="min-height:520px;">
     <div class="hero-bg" aria-hidden="true"><div class="grid"></div></div>
     <div class="container hero-inner">
       <div class="hero-copy reveal">
-        <div class="eyebrow">Return-to-Ship Safety</div>
-        <h1 style="margin-top:18px;">What Is Return-to-Ship Safety?</h1>
+        <div class="eyebrow">Return-to-Ship Timing</div>
+        <h1 style="margin-top:18px;">What Is Return-to-Ship Timing?</h1>
         <p class="hero-sub">
-          Return-to-Ship Safety is the missing intelligence layer between a countdown timer and the passenger's real walking route back to the pier.
+          Return-to-Ship Timing adds walking-time estimates to the all-aboard countdown.
         </p>
         <p class="hero-sub" style="margin-top:14px; font-weight:600;">
-          A timer tells passengers when. ShipSafe shows whether they can still make it back.
+          A timer tells passengers when. ShipSafe estimates whether they have time to make it back.
         </p>
         <div class="hero-cta">
           <a class="btn accent lg" href="mailto:info@shipsafesdk.com?subject=Return-to-Ship%20Safety%20Demo">Schedule a Demo <span class="arrow">&rarr;</span></a>
@@ -85,7 +86,7 @@
           <div class="eyebrow">Category Definition</div>
           <h2 style="margin-top:18px;">More than an all-aboard countdown.</h2>
         </div>
-        <p>Return-to-Ship Safety helps a cruise-line passenger app answer a practical port-day question: does this guest still have enough walking time to return with the configured buffer?</p>
+        <p>While the app is open, Return-to-Ship Timing helps a cruise-line passenger app estimate whether a guest still has enough walking time to return.</p>
       </div>
       <div class="features reveal">
         <div class="feature">
@@ -94,7 +95,7 @@
         </div>
         <div class="feature">
           <h3>Smart return alerts</h3>
-          <p>Alerts escalate as the return margin narrows, moving from early guidance to urgent return prompts based on route, pace, all-aboard time, and configured buffers.</p>
+          <p>While the app is open, your app can show alerts that escalate as the return margin narrows, based on estimated route and pace and the all-aboard time.</p>
         </div>
         <div class="feature">
           <h3>Existing app integration</h3>
@@ -110,7 +111,7 @@
         <div class="step">
           <div class="step-num">01 · INGEST</div>
           <h3>Load operational context</h3>
-          <p>The host app supplies ship, port, all-aboard, and configured alert-buffer context for the active port call.</p>
+          <p>The host app supplies ship, port, and all-aboard context for the active port call.</p>
         </div>
         <div class="step">
           <div class="step-num">02 · CALCULATE</div>
@@ -120,22 +121,22 @@
         <div class="step">
           <div class="step-num">03 · ALERT</div>
           <h3>Guide before risk becomes urgent</h3>
-          <p>Passengers receive earlier, clearer guidance while the app still has time to influence behavior.</p>
+          <p>While the app is open, it can show passengers earlier guidance about when to return.</p>
         </div>
         <div class="step">
           <div class="step-num">04 · REVIEW</div>
           <h3>Measure during pilots</h3>
-          <p>Pilot reporting can review alerts, close-call signals, field-test observations, and integration questions without overstating impact.</p>
+          <p>Any pilot reporting would need to be agreed before a pilot begins.</p>
         </div>
       </div>
       <div class="article-cta" style="margin-top:40px;">
-        <p>Explore the field tests and GoTime excursion layer that extend Return-to-Ship Safety into meeting-point navigation.</p>
+        <p>Explore the field tests and GoTime excursion layer that extend Return-to-Ship Timing into meeting-point navigation.</p>
         <a href="/blog/2026-04-29-field-test-budapest/" class="cta-link">Read the Budapest field test &rarr;</a>
         <a href="/gotime/" class="cta-link" style="margin-left:18px;">See GoTime &rarr;</a>
       </div>
       <figure class="page-visual reveal">
-        <img src="/assets/field-test/hero_dashboard.png" alt="ShipSafe SDK dashboard showing walking ETA, compass, speed, and return guidance in Ocho Rios">
-        <figcaption>Field-test dashboard example: offline walking ETA and return guidance shown inside the passenger-app experience.</figcaption>
+        <img src="/assets/field-test/hero_dashboard.png" alt="Individual Ocho Rios walk in February 2026: test app showing estimated walking time, compass, speed, and return guidance.">
+        <figcaption>Earlier field walk in Ocho Rios, February 2026: example of offline walking-time estimates and return guidance.</figcaption>
       </figure>
     </div>
   </section>
@@ -143,7 +144,7 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-bottom">
-        <span>&copy; 2026 ShipSafe SDK. Return-to-Ship Safety infrastructure for cruise-line passenger apps.</span>
+        <span>&copy; 2026 ShipSafe SDK. Return-to-Ship Timing infrastructure for cruise-line passenger apps.</span>
         <span><a href="/pilot-program/" style="color:var(--ink-dim); text-decoration:underline; text-underline-offset:3px;">Pilot Program</a></span>
       </div>
     </div>

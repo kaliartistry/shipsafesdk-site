@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Budapest Field Test: Offline Walking ETAs in a City We'd Never Set Foot In | ShipSafe SDK</title>
-  <meta name="description" content="A first-time walk through Budapest in airplane mode — to St. Stephen's Basilica and back to the pier — showing offline ETA and GoTime meeting-point guidance in a field test.">
+  <meta name="description" content="One earlier walk through Budapest in airplane mode in April 2026 — to St. Stephen&#x27;s Basilica and back to the pier — using offline walking-time estimates and GoTime meeting-point guidance.">
   <meta property="og:title" content="Budapest Field Test: Offline Walking ETAs in a City We'd Never Set Foot In">
-  <meta property="og:description" content="A first-time walk through Budapest in airplane mode — to St. Stephen's Basilica and back to the pier — showing offline ETA and GoTime meeting-point guidance in a field test.">
+  <meta property="og:description" content="One earlier walk through Budapest in airplane mode in April 2026 — to St. Stephen&#x27;s Basilica and back to the pier — using offline walking-time estimates and GoTime meeting-point guidance.">
   <meta property="og:image" content="https://shipsafesdk.com/assets/field-test/budapest_og_basilica.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -16,7 +16,7 @@
   <meta property="article:published_time" content="2026-04-29">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Budapest Field Test: Offline Walking ETAs in a City We'd Never Set Foot In">
-  <meta name="twitter:description" content="A first-time walk through Budapest in airplane mode — to St. Stephen's Basilica and back to the pier — showing offline ETA and GoTime meeting-point guidance in a field test.">
+  <meta name="twitter:description" content="One earlier walk through Budapest in airplane mode in April 2026 — to St. Stephen&#x27;s Basilica and back to the pier — using offline walking-time estimates and GoTime meeting-point guidance.">
   <meta name="twitter:image" content="https://shipsafesdk.com/assets/field-test/budapest_og_basilica.png">
   <meta name="twitter:image:alt" content="ShipSafe walking route through Budapest closing in on St. Stephen's Basilica, 5 minutes from the GoTime meeting point.">
   <link rel="canonical" href="https://shipsafesdk.com/blog/2026-04-29-field-test-budapest/">
@@ -261,7 +261,7 @@
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     "headline": "Budapest Field Test: Offline Walking ETAs in a City We'd Never Set Foot In",
-    "description": "A first-time walk through Budapest in airplane mode — to St. Stephen's Basilica and back to the pier — showing offline ETA and GoTime meeting-point guidance in a field test.",
+    "description": "One earlier walk through Budapest in airplane mode in April 2026 — to St. Stephen's Basilica and back to the pier — using offline walking-time estimates and GoTime meeting-point guidance.",
     "image": [
       "https://shipsafesdk.com/assets/field-test/budapest_og_basilica.png",
       "https://shipsafesdk.com/assets/field-test/budapest_og_basilica_1x1.png",
@@ -324,6 +324,7 @@
       <div class="article-eyebrow">Field Test · Budapest, Hungary</div>
       <div class="article-date">April 29, 2026 · Walk recorded April 27, 2026</div>
       <h1>Budapest Field Test: Offline Walking ETAs in a City We'd Never Set Foot In</h1>
+      <p class="site-testing-banner" role="note" style="display: block; margin: 0; padding: 16px 24px; background: #eaf4fb; color: #10243a; border-top: 1px solid #c5dcea; border-bottom: 1px solid #c5dcea; font-size: 15px; line-height: 1.5; font-weight: 500; text-align: center; margin-top: 24px; border-radius: 8px;">ShipSafe SDK is in testing. Guests' apps display its estimates and alerts while the app is open. ShipSafe is an advisory tool; passengers should always follow the cruise line's official instructions.</p>
       <p class="deck">A first-time-in-city walk to St. Stephen's Basilica and back to the pier. Airplane mode the whole time. The numbers came out cleaner than we expected.</p>
     </div>
   </section>
@@ -356,7 +357,7 @@
       </div>
 
       <!-- Hook -->
-      <h2>A timer tells passengers when. ShipSafe shows whether they can still make it back.</h2>
+      <h2>A timer tells passengers when. ShipSafe estimates whether they have time to make it back.</h2>
 
       <p>Countdown timers tell passengers <em>when</em> all-aboard is. That's a real upgrade for the industry. But knowing when you have to be back is only half the problem. The other half — the part ShipSafe focuses on — is whether the passenger still has enough walking time to return.</p>
 
@@ -369,6 +370,7 @@
           <source src="/assets/field-test/budapest_field_test_narrated.mp4" type="video/mp4">
         </video>
       </div>
+      <p class="article-img-caption">Earlier individual field walk in Budapest, April 2026. ShipSafe SDK is in testing.</p>
 
       <!-- Setup -->
       <h2>The setup</h2>
@@ -382,9 +384,9 @@
       <!-- Walk narrative: four moments -->
       <h2>What the SDK actually did during the walk</h2>
 
-      <p><strong>Time-to-ship awareness, no internet required.</strong> From the second I stepped off the gangway, the app was tracking my walking speed, the distance back to the pier, and the time I had left before all-aboard. It does this on the device. There is no "we'll catch up when you reconnect" delay. The countdown was honest the whole time, and when I slowed down to read a sign, it noticed and adjusted.</p>
+      <p><strong>Time-to-ship awareness, no internet required.</strong> From the second I stepped off the gangway, the open app was tracking my walking speed, the distance back to the pier, and the time I had left before all-aboard. During this walk, it did this on the device without reconnecting to the internet, and when I slowed down to read a sign, it adjusted.</p>
 
-      <p><strong>Walking-path routing, not driving routing.</strong> Anyone who has tried to use a generic mapping app on foot in a European city knows the problem: it tries to put you on a road built for cars. ShipSafe routed me through pedestrian streets, around the car-only stretches, and across the squares that a driving route would refuse to acknowledge. Because the SDK knows it's planning for a person on foot, not a vehicle, it stays on streets a person can actually walk.</p>
+      <p><strong>Walking-path routing, not driving routing.</strong> Anyone who has tried to use a generic mapping app on foot in a European city knows the problem: it tries to put you on a road built for cars. ShipSafe routed me through pedestrian streets, around the car-only stretches, and across the squares that a driving route would refuse to acknowledge. ShipSafe uses walking-route data to plan pedestrian paths; local conditions can differ from the map.</p>
 
       <p><strong>Live re-routing when I went the wrong way.</strong> I made one wrong turn near Vörösmarty tér — genuinely wrong, not a manufactured one — and the route updated within a few seconds. No spinner. No "no connection" error. Same thing happened later when a faster path opened up after I crossed onto a smaller street: the ETA dropped, the new line drew, and the alert thresholds reset against the new arrival time.</p>
 
@@ -401,9 +403,9 @@
 
       <p>Ocho Rios, the previous field test, exercised the back-to-ship layer — the layer that helps passengers understand whether they still have enough time to return. Budapest exercised that <em>and</em> the GoTime excursion-awareness layer in the same walk.</p>
 
-      <p>St. Stephen's wasn't just a generic destination. It was a real shore-excursion meeting point, with a real meet-by time, on a real itinerary. The SDK tracked the walking ETA to that meeting point alongside the walking ETA back to the ship. Two clocks running in parallel, both on-device, both right.</p>
+      <p>St. Stephen's wasn't just a generic destination. It was a real shore-excursion meeting point, with a real meet-by time, on a real itinerary. The SDK tracked the walking ETA to that meeting point alongside the walking ETA back to the ship. During this walk, both estimates ran on the device and gave me useful guidance.</p>
 
-      <p>That is the difference GoTime makes for the passenger experience. The cruise app already knows where the meeting point is. With ShipSafe, the app also knows whether the passenger is actually going to make it there on foot — early enough to do something about it if the answer is no.</p>
+      <p>That is the difference GoTime makes for the passenger experience. When the cruise app passes in the meeting point, ShipSafe estimates whether the passenger has time to walk there, helping them decide when to leave.</p>
 
       <!-- Two-continent validation -->
       <h2>Two continents, same result</h2>
@@ -417,9 +419,9 @@
       <!-- Plans / close -->
       <h2>What this means if you're a cruise line</h2>
 
-      <p>The same SDK runs across three tiers. <strong>Core</strong> handles offline walking ETAs, pace-adjusted timing, compass bearing, and departure alerts — the basics of return-to-ship guidance. <strong>Navigator</strong> adds route-aware walking guidance, nearby essentials, self-healing GPS, and re-routing. <strong>Navigator Plus</strong> adds multi-route alternatives and the GoTime excursion-awareness layer that Budapest exercised — offline walking guidance to meeting points alongside the back-to-ship layer.</p>
+      <p>The same SDK runs across three tiers. <strong>Core</strong> handles offline walking ETAs, pace-adjusted timing, compass bearing, and departure alerts — the basics of return-to-ship guidance. <strong>Navigator</strong> adds route-aware walking guidance, nearby essentials, filtered location readings, and re-routing. <strong>Navigator Plus</strong> adds multi-route alternatives and the GoTime excursion-awareness layer that Budapest exercised — offline walking guidance to meeting points alongside the back-to-ship layer.</p>
 
-      <p>Passengers don't download anything separate. There's no settings screen. Boarding times, ship names, and port data are fed into the host app automatically. The SDK activates when guests go ashore and watches the clock so they don't have to.</p>
+      <p>Passengers don't download anything separate. The cruise app supplies boarding times, ship names, and port data, and starts ShipSafe when guests go ashore. While the app is open, it can remind guests when it's time to head back.</p>
 
       <p>If you want to see what this looks like running live on a phone — including the Budapest test data — I'm happy to walk you through it.</p>
 
@@ -428,12 +430,12 @@
       <hr class="article-divider">
 
       <div class="article-cta">
-        <p>ShipSafe SDK gives cruise-line apps offline walking ETAs and escalating alerts to reduce late-return and missed-excursion risk.</p>
-        <a href="/return-to-ship-safety/" class="cta-link">Learn about Return-to-Ship Safety &rarr;</a>
+        <p>ShipSafe SDK is currently in testing. Once a cruise line's app has loaded the port data, the SDK can provide offline estimates of walking time and, while the app is open, escalating alerts, to help passengers judge when to start the walk back.</p>
+        <a href="/return-to-ship-safety/" class="cta-link">Learn about Return-to-Ship Timing &rarr;</a>
       </div>
 
       <div class="article-patent-line">
-        ShipSafe SDK is protected by multiple pending U.S. patent applications.
+        Patent pending.
       </div>
 
       <div class="article-bottom-nav">
@@ -458,7 +460,7 @@
       <div class="footer-bottom">
         <p>&copy; 2026 ShipSafe SDK. All rights reserved. &nbsp;|&nbsp; shipsafesdk.com</p>
         <p class="footer-founder">Founded by <a href="mailto:info@shipsafesdk.com">Kali McCarthy</a></p>
-        <p class="footer-patent">ShipSafe SDK is protected by multiple pending U.S. patent applications.</p>
+        <p class="footer-patent">Patent pending.</p>
       </div>
     </div>
   </footer>
