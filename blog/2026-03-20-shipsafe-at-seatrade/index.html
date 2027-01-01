@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ShipSafe SDK at Seatrade 2026: Solving the Pier Runner Problem | ShipSafe SDK</title>
-  <meta name="description" content="ShipSafe SDK is at Seatrade Cruise Global 2026 showing Return-to-Ship Safety, offline walking ETAs, and GoTime excursion navigation for cruise-line apps.">
+  <title>ShipSafe SDK at Seatrade 2026: The Pier Runner Problem | ShipSafe SDK</title>
+  <meta name="description" content="Archived post about ShipSafe SDK at Seatrade Cruise Global 2026: Return-to-Ship Timing, offline walking-time estimates, and GoTime excursion navigation. ShipSafe SDK is in testing.">
   <meta property="og:title" content="ShipSafe SDK at Seatrade Cruise Global 2026">
-  <meta property="og:description" content="Offline walking ETAs that actually work in port. Smart alerts that escalate before passengers become pier runners. We're at Seatrade — let's talk.">
+  <meta property="og:description" content="ShipSafe SDK is in testing. While the app is open, your app can show alerts that escalate as the time to return narrows.">
   <meta property="og:image" content="https://shipsafesdk.com/assets/logo.png">
   <meta property="og:url" content="https://shipsafesdk.com/blog/2026-03-20-shipsafe-at-seatrade/">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-03-20">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ShipSafe SDK at Seatrade Cruise Global 2026">
-  <meta name="twitter:description" content="Offline walking ETAs that actually work in port. Smart alerts that escalate before passengers become pier runners. We're at Seatrade — let's talk.">
+  <meta name="twitter:description" content="ShipSafe SDK is in testing. While the app is open, your app can show alerts that escalate as the time to return narrows.">
   <meta name="author" content="Kali McCarthy">
   <link rel="canonical" href="https://shipsafesdk.com/blog/2026-03-20-shipsafe-at-seatrade/">
   <meta property="og:site_name" content="ShipSafe SDK">
@@ -182,8 +182,8 @@
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "ShipSafe SDK at Seatrade 2026: Solving the Pier Runner Problem",
-    "description": "ShipSafe SDK is at Seatrade Cruise Global 2026 showing Return-to-Ship Safety, offline walking ETAs, and GoTime excursion navigation for cruise-line apps.",
+    "headline": "ShipSafe SDK at Seatrade 2026: The Pier Runner Problem",
+    "description": "Archived post about ShipSafe SDK at Seatrade Cruise Global 2026: Return-to-Ship Timing, offline walking-time estimates, and GoTime excursion navigation. ShipSafe SDK is in testing.",
     "image": "https://shipsafesdk.com/assets/logo.png",
     "datePublished": "2026-03-20",
     "dateModified": "2026-04-29",
@@ -239,7 +239,8 @@
     <div class="container">
       <a href="/blog/" class="article-back">&larr; Back to Blog</a>
       <div class="article-date">March 20, 2026 &nbsp;&middot;&nbsp; By Kali McCarthy</div>
-      <h1>ShipSafe SDK at Seatrade 2026: The Pier Runner Problem Has a Solution</h1>
+      <h1>ShipSafe SDK at Seatrade 2026: The Pier Runner Problem</h1>
+      <p class="site-testing-banner" role="note" style="display: block; margin: 0; padding: 16px 24px; background: #eaf4fb; color: #10243a; border-top: 1px solid #c5dcea; border-bottom: 1px solid #c5dcea; font-size: 15px; line-height: 1.5; font-weight: 500; text-align: center; margin-top: 24px; border-radius: 8px;">ShipSafe SDK is in testing. Guests' apps display its estimates and alerts while the app is open. ShipSafe is an advisory tool; passengers should always follow the cruise line's official instructions.</p>
     </div>
   </header>
 
@@ -247,33 +248,35 @@
   <section class="article-body">
     <div class="container">
 
-      <h2>A Problem Everyone Talks About, Nobody Solves</h2>
+      <p>Editor's note (January 1, 2027): This archived post has been updated to describe ShipSafe SDK's current status. ShipSafe SDK is in testing.</p>
+
+      <h2>The Pier Runner Problem</h2>
 
       <p>If you work in cruise operations, you already know the pier runner problem creates more than one kind of operational burden: schedule pressure, guest-service escalation, port-team coordination, and brand risk when a late-return moment becomes public.</p>
 
-      <p>The industry has tried countdown timers, push notifications, and geofenced reminders. These help — but they all share the same fundamental limitation: <strong>they don't know how long it actually takes to walk back.</strong></p>
+      <p>The industry has tried countdown timers, push notifications, and geofenced reminders. These help passengers keep time. <strong>ShipSafe adds an estimate of how long it will take to walk back.</strong></p>
 
       <div class="article-callout">
         <p>A map pin that looks "5 minutes away" might be a 15-minute walk through winding port streets. Passengers make decisions based on this bad data every single day.</p>
       </div>
 
-      <p>That's the Return-to-Ship Safety gap ShipSafe SDK is built to address. And that's why we're at Seatrade this year.</p>
+      <p>That's the Return-to-Ship Timing gap ShipSafe SDK is built to address.</p>
 
       <h2>What ShipSafe SDK Actually Does</h2>
 
-      <p>ShipSafe is a drop-in SDK that integrates into your existing passenger app. No new download for passengers, no new app to support. Once embedded, it delivers three capabilities that don't exist anywhere else in the market:</p>
+      <p>ShipSafe is a Flutter SDK, currently in testing, that your developers can add for iOS and Android inside your existing passenger app. Passengers don't need to download another app. Once your team integrates it, it offers three capabilities:</p>
 
       <ul>
         <li><strong>Offline walking ETAs</strong> — Route-aware pedestrian guidance designed for port days with unreliable connectivity. Field-tested in Ocho Rios against Google Maps and exercised again in Budapest in airplane mode.</li>
-        <li><strong>Escalating smart alerts</strong> — Not a static 30-minute warning. ShipSafe continuously calculates the passenger's walking time back to the pier and escalates through four stages: Green (plenty of time), Yellow (start heading back), Orange (leave now), Red (at risk of missing the ship). The alerts are mathematically derived from real walking distance, not arbitrary timers.</li>
-        <li><strong>GoTime excursion tracking</strong> — The same offline routing pipeline extended to excursion meeting points. Passengers get ETAs to booked tour meeting points, with smart alerts that escalate before meeting-point risk becomes urgent.</li>
+        <li><strong>Escalating alerts</strong> — While the app is open, ShipSafe recalculates its estimate of the passenger's walking time back to the pier each time your app sends a location update. It moves through four stages of increasing urgency: Green, Yellow, Orange and Red, or shows that an estimate is unavailable. These statuses are estimates.</li>
+        <li><strong>GoTime excursion timing</strong> — The same offline routing pipeline extended to excursion meeting points supplied by your app. Once the port data is loaded and while the app is open, your app can show walking-time estimates to the meeting point.</li>
       </ul>
 
       <h2>Why This Matters at Seatrade</h2>
 
       <p>Seatrade brings together the people who actually make fleet technology decisions — heads of IT, VP of operations, guest experience directors, port operations managers. These are the people who live with the downstream costs of pier runners every sailing season.</p>
 
-      <p>The conversations I'm having this week are straightforward: <strong>your passenger app already has the screen real estate. ShipSafe gives it the intelligence.</strong> Four lines of code to integrate. No new infrastructure. No additional app for passengers to download. The SDK runs inside what you already have.</p>
+      <p>The conversations I'm having this week are straightforward: <strong>your passenger app already has the screen real estate. ShipSafe SDK, currently in testing, gives it walking-time estimates.</strong> Add it to the Flutter app you already have: your team connects location, all-aboard times, and port data, and ShipSafe calculates walking routes on the phone. Passengers don't need to download another app. The SDK runs inside what you already have.</p>
 
       <div class="stat-inline">
         <div class="stat-inline-item">
@@ -292,20 +295,20 @@
 
       <h2>Field-Tested, Patent Pending</h2>
 
-      <p>ShipSafe SDK isn't a pitch deck. The offline routing engine has been <a href="/blog/2026-03-15-field-test-ocho-rios/" style="color: var(--teal); font-weight: 500;">field-tested in real port conditions</a> — walking 17 minutes through Ocho Rios, Jamaica with no internet, producing ETAs within two minutes of Google Maps' connected result. The core technology is protected by multiple pending U.S. patent applications.</p>
+      <p>ShipSafe SDK isn't a pitch deck. The offline routing engine has been <a href="/blog/2026-03-15-field-test-ocho-rios/" style="color: var(--teal); font-weight: 500;">field-tested in real port conditions</a> — walking 17 minutes through Ocho Rios, Jamaica with no internet, producing ETAs within two minutes of Google Maps' connected result. Patent pending.</p>
 
-      <p>This is SDK code ready for structured pilot conversations. We're talking to cruise lines about limited deployments that can validate integration, alert behavior, and operating impact with real partner data.</p>
+      <p>This SDK is in testing, and we're looking for a design-partner pilot to test integration and alert behavior.</p>
 
       <hr class="article-divider">
 
-      <h2>Let's Talk at Seatrade</h2>
+      <h2>Talk to Us About ShipSafe</h2>
 
-      <p>I'm meeting with cruise line operations, IT, and port teams throughout the week. If you're responsible for passenger safety, departure operations, or shore excursion revenue — I'd like to show you what ShipSafe can do inside your app.</p>
+      <p>We welcome conversations with cruise line operations, IT, and port teams. If you're responsible for passenger safety, departure operations, or shore excursion revenue — I'd like to show you what ShipSafe can do inside your app.</p>
 
       <p>No booth, no slide deck. Just a live demo on a real device showing offline walking ETAs in action.</p>
 
       <div class="article-cta">
-        <p>At Seatrade or planning your fleet technology for next season? Let's connect.</p>
+        <p>Planning your fleet technology? Let's connect.</p>
         <a href="mailto:info@shipsafesdk.com?subject=Seatrade%202026%20%E2%80%94%20ShipSafe%20SDK" class="cta-link">info@shipsafesdk.com &rarr;</a>
       </div>
 
@@ -330,7 +333,7 @@
       <div class="footer-bottom">
         <p>&copy; 2026 ShipSafe SDK. All rights reserved. &nbsp;|&nbsp; shipsafesdk.com</p>
         <p class="footer-founder">Founded by <a href="mailto:info@shipsafesdk.com">Kali McCarthy</a></p>
-        <p class="footer-patent">ShipSafe SDK is protected by multiple pending U.S. patent applications.</p>
+        <p class="footer-patent">Patent pending.</p>
       </div>
     </div>
   </footer>

@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ShipSafe SDK — Return-to-Ship Safety for Cruise Lines</title>
-  <meta name="description" content="ShipSafe SDK adds offline walking ETAs, return-to-ship alerts, GoTime excursion meeting-point navigation, and Rendezvous offline group meeting points to existing iOS and Android cruise passenger apps.">
-  <meta property="og:title" content="ShipSafe SDK — Return-to-Ship Safety for Cruise Lines">
-  <meta property="og:description" content="A B2B Passenger Safety SDK for cruise lines and cruise platforms: offline walking ETAs, return-to-ship alerts, and GoTime excursion timing intelligence.">
+  <title>ShipSafe SDK — Return-to-Ship Timing for Cruise Lines</title>
+  <meta name="description" content="Flutter SDK in testing for iOS and Android. Once your app has loaded the port data, ShipSafe can provide walking-time estimates and, while the app is open, return alerts for your app to display.">
+  <meta property="og:title" content="ShipSafe SDK — Return-to-Ship Timing for Cruise Lines">
+  <meta property="og:description" content="Flutter SDK in testing for iOS and Android. Once your app has loaded the port data, ShipSafe can provide walking-time estimates and, while the app is open, return alerts for your app to display.">
   <meta property="og:image" content="https://shipsafesdk.com/assets/logo.png">
   <meta property="og:url" content="https://shipsafesdk.com">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ShipSafe SDK — Return-to-Ship Safety for Cruise Lines">
-  <meta name="twitter:description" content="B2B Passenger Safety SDK for existing cruise-line apps: offline walking ETAs, smart return alerts, and GoTime excursion navigation.">
+  <meta name="twitter:title" content="ShipSafe SDK — Return-to-Ship Timing for Cruise Lines">
+  <meta name="twitter:description" content="Flutter SDK in testing for iOS and Android. Once your app has loaded the port data, ShipSafe can provide walking-time estimates and, while the app is open, return alerts for your app to display.">
   <meta name="google-site-verification" content="b6KUBfLxOpJENUfia0g-dzUTS3TaPbM61BSmSOU9vjw">
   <link rel="canonical" href="https://shipsafesdk.com/">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Kali McCarthy">
-  <meta name="keywords" content="return-to-ship safety, cruise ship SDK, passenger safety SDK, walking ETA, cruise line technology, excursion navigation, maritime safety, cruise departure alerts, offline navigation, GoTime excursion tracking">
+  <meta name="keywords" content="return-to-ship timing, cruise ship SDK, walking ETA, cruise line technology, excursion navigation, cruise departure alerts, offline navigation, GoTime excursion timing">
   <meta property="og:site_name" content="ShipSafe SDK">
   <meta property="og:locale" content="en_US">
   <meta name="theme-color" content="#06101f">
@@ -35,7 +35,7 @@
     "name": "ShipSafe SDK",
     "url": "https://shipsafesdk.com",
     "logo": "https://shipsafesdk.com/assets/logo.png",
-    "description": "ShipSafe SDK adds offline walking ETAs, return-to-ship alerts, and excursion meeting point navigation to existing cruise-line passenger apps.",
+    "description": "Flutter SDK in testing for iOS and Android. Once your app has loaded the port data, ShipSafe can provide walking-time estimates and, while the app is open, return alerts for your app to display.",
     "founder": {
       "@type": "Person",
       "name": "Kali McCarthy"
@@ -55,13 +55,13 @@
     "name": "ShipSafe SDK",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "iOS, Android",
-    "description": "B2B Passenger Safety SDK for cruise lines: offline walking ETAs, escalating return alerts, excursion navigation, and self-healing GPS for existing passenger apps.",
+    "description": "Flutter SDK in testing for cruise line apps: on-device walking-time estimates and return alerts while the app is open.",
     "creator": {
       "@type": "Organization",
       "name": "ShipSafe SDK",
       "url": "https://shipsafesdk.com"
     },
-    "featureList": "Offline Walking ETAs, Escalating Smart Alerts, Self-Healing GPS, GoTime Excursion Tracking, Rendezvous Offline Meeting Points, Nearby Port Essentials, Multi-Route Alternatives"
+    "featureList": "Offline Walking ETAs, Escalating Smart Alerts, Filtered Location Readings, GoTime Excursion Tracking, Rendezvous Offline Meeting Points, Nearby Port Essentials, Multi-Route Alternatives"
   }
   </script>
 </head>
@@ -76,7 +76,7 @@
       </a>
       <nav class="nav-links" id="navLinks">
         <a href="#problem">Problem</a>
-        <a href="/return-to-ship-safety/">Return-to-Ship Safety</a>
+        <a href="/return-to-ship-safety/">Return-to-Ship Timing</a>
         <a href="#how-it-works">How It Works</a>
         <a href="/gotime/">GoTime</a>
         <a href="#rendezvous">Rendezvous</a>
@@ -94,11 +94,12 @@
   </header>
 
   <!-- ============ HERO ============ -->
+  <div class="site-testing-banner" role="note" style="display: block; margin: 0; padding: 16px 24px; background: #eaf4fb; color: #10243a; border-top: 1px solid #c5dcea; border-bottom: 1px solid #c5dcea; font-size: 15px; line-height: 1.5; font-weight: 500; text-align: center;">ShipSafe SDK is in testing. Guests' apps display its estimates and alerts while the app is open. ShipSafe is an advisory tool; passengers should always follow the cruise line's official instructions.</div>
   <section class="hero" id="top">
     <div class="hero-bg" aria-hidden="true"><div class="grid"></div></div>
     <div class="container hero-inner">
       <div class="hero-copy reveal">
-        <div class="eyebrow">Passenger Safety SDK · Patent Pending</div>
+        <div class="eyebrow">Return Timing SDK · Patent Pending</div>
         <h1 style="margin-top:18px;">
           Every Port Day Has a <span class="accent-word">Return Window.</span><br>
           Give Passengers <span class="gradient-word">Earlier Return Guidance.</span>
@@ -107,7 +108,7 @@
           ShipSafe SDK adds offline return-to-ship and excursion timing intelligence to your existing passenger app, helping guests understand whether they still have enough time to return or reach a meeting point.
         </p>
         <p class="hero-sub" style="margin-top:14px; font-weight:600;">
-          A timer tells passengers when. ShipSafe shows whether they can still make it back.
+          A timer tells passengers when. ShipSafe estimates whether they have time to make it back.
         </p>
         <div class="hero-cta">
           <a class="btn accent lg" href="mailto:info@shipsafesdk.com?subject=ShipSafe%20SDK%20Demo%20Request">
@@ -117,15 +118,15 @@
         </div>
         <div class="hero-meta">
           <span class="dot"></span>
-          <span>Live field-tested · Budapest · Apr 2026 &nbsp;·&nbsp; Ocho Rios · Feb 2026</span>
+          <span>Earlier field walks · Budapest · Apr 2026 &nbsp;·&nbsp; Ocho Rios · Feb 2026</span>
           <span style="color:var(--border-strong)">·</span>
-          <span class="mono">iOS &nbsp;·&nbsp; Android</span>
+          <span class="mono">Flutter SDK in testing for iOS &amp; Android</span>
         </div>
       </div>
 
-      <div class="hero-device reveal" id="live-demo" aria-label="Live Return-to-Ship Safety demo">
+      <div class="hero-device reveal" id="live-demo" aria-label="Illustration of Return-to-Ship Timing">
         <div class="hero-chip c1">
-          <span class="dot"></span>Live return guidance
+          <span class="dot"></span>Example return guidance
         </div>
         <div class="hero-chip c2">
           Return margin updates as time changes
@@ -221,11 +222,11 @@
     <div class="container trust-inner">
       <div class="trust-label">Built for cruise lines</div>
       <div class="trust-items">
-        <span>Works Offline</span>
-        <span>Drop-in iOS &amp; Android</span>
+        <span>Offline Walking Estimates</span>
+        <span>Flutter SDK in testing for iOS &amp; Android</span>
         <span>Patent Pending</span>
-        <span>Growing Port Coverage</span>
-        <span>Zero Per-Port Config</span>
+        <span>Walking Data by Port</span>
+        <span>Walking Data Prepared for Each Port</span>
       </div>
     </div>
   </section>
@@ -255,17 +256,17 @@
         <div class="stat-card">
           <div class="stat-num">PR</div>
           <div class="stat-label">Reputation Risk</div>
-          <p class="stat-desc">Late-return incidents can become visible guest-experience moments. Earlier return guidance helps operators support calmer, more predictable port-day returns.</p>
+          <p class="stat-desc">Late-return incidents can become visible guest-experience moments. Earlier return guidance is designed to help passengers judge when to return.</p>
         </div>
         <div class="stat-card">
           <div class="stat-num">OFF</div>
           <div class="stat-label">Offline Port Conditions</div>
-          <p class="stat-desc">Connectivity is unreliable on port days. ShipSafe uses offline walking ETAs and on-device port data so return guidance can remain available without roaming or Wi-Fi.</p>
+          <p class="stat-desc">Connectivity is unreliable on port days. Once your app has loaded the port's walking data and the ship's location, ShipSafe calculates walking times on the phone, without roaming or Wi-Fi.</p>
         </div>
         <div class="stat-card">
           <div class="stat-num">GO</div>
           <div class="stat-label">Excursion Meeting Points</div>
-          <p class="stat-desc">GoTime extends the same timing logic to excursion meeting points, giving passengers clearer guidance before meeting-point risk becomes urgent.</p>
+          <p class="stat-desc">GoTime extends the same timing logic to excursion meeting points. While the app is open, your app can show walking-time estimates to those meeting points.</p>
         </div>
       </div>
     </div>
@@ -277,9 +278,9 @@
       <div class="section-head reveal">
         <div>
           <div class="eyebrow">The Solution</div>
-          <h2 style="margin-top:18px;">What ShipSafe SDK delivers for Return-to-Ship Safety <span class="badge-pill" style="vertical-align:middle;">Patent Pending</span></h2>
+          <h2 style="margin-top:18px;">What ShipSafe SDK delivers for Return-to-Ship Timing <span class="badge-pill" style="vertical-align:middle;">Patent Pending</span></h2>
         </div>
-        <p>A drop-in SDK that turns your existing passenger app into a safety system for departures and excursions — no new app required.</p>
+        <p>An SDK, currently in testing, that your developers can add to your existing passenger app to help guests time the walk back to the ship or to an excursion — no new app for passengers.</p>
       </div>
 
       <div class="features reveal">
@@ -287,7 +288,7 @@
           <div class="feature-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><polyline points="12,6 12,12 16,14"/></svg>
           </div>
-          <h3>Accurate Offline Walking ETAs</h3>
+          <h3>Offline Walking Time Estimates</h3>
           <p>Designed for port days with unreliable connectivity. Passengers see route-aware walking ETAs that help them judge whether they still have enough time to return.</p>
         </div>
         <div class="feature">
@@ -295,35 +296,35 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a6 6 0 016 6v4l2 3H4l2-3V8a6 6 0 016-6zM9 18a3 3 0 006 0"/></svg>
           </div>
           <h3>Escalating Smart Alerts</h3>
-          <p>Gentle reminders intensify as the return margin narrows, giving passengers earlier guidance before return risk becomes critical.</p>
+          <p>While the app is open and receiving location updates, your app can show reminders that become more urgent as the time to return narrows.</p>
         </div>
         <div class="feature">
           <div class="feature-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8" stroke-dasharray="3 3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
           </div>
-          <h3>Self-Healing GPS</h3>
-          <p>Handles GPS drift, urban canyons, and signal loss automatically. Reliable positioning in the real-world conditions ports throw at you.</p>
+          <h3>Filtered Location Readings</h3>
+          <p>Filters out weak location readings and smooths walking estimates. If GPS is lost, the last reading is kept until a new one arrives.</p>
         </div>
         <div class="feature">
           <div class="feature-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M8 3v3M16 3v3"/><polyline points="9,15 11,17 15,13"/></svg>
           </div>
-          <h3>Black-Box Integration</h3>
-          <p>Drop-in SDK framing for iOS and Android passenger apps, with pilot scope, alert rules, and operating assumptions configured with the cruise-line team.</p>
+          <h3>Integration With Your Team</h3>
+          <p>Integration into passenger apps, planned with your team. Today ShipSafe is a Flutter SDK for iOS and Android.</p>
         </div>
         <div class="feature">
           <div class="feature-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 00-8 8c0 6 8 12 8 12s8-6 8-12a8 8 0 00-8-8z"/></svg>
           </div>
           <h3>GoTime Excursion Tracking</h3>
-          <p>Track walking ETAs to excursion meeting points, not just the pier. Passengers get escalating alerts when it's time to leave for their tour — same trusted pipeline, multiple destinations.</p>
+          <p>Estimate walking ETAs to multiple excursion meeting points set up by your app, alongside the pier. While the app is open, your app can show when it estimates it is time to leave for a tour.</p>
         </div>
         <div class="feature">
           <div class="feature-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20l6-16 4 10 2-4 4 10"/></svg>
           </div>
           <h3>Nearby Port Essentials</h3>
-          <p>Surface the closest ATMs, restrooms, pharmacies, and Wi-Fi hotspots. Passengers feel confident exploring — and spend more time (and money) ashore.</p>
+          <p>Show nearby ATMs, restrooms, and pharmacies from the port data stored on the phone, where that data is available.</p>
         </div>
       </div>
     </div>
@@ -335,31 +336,26 @@
       <div class="section-head reveal">
         <div>
           <div class="eyebrow">How It Works</div>
-          <h2 style="margin-top:18px;">Four steps to safer departures.</h2>
+          <h2 style="margin-top:18px;">Three steps to earlier return guidance.</h2>
         </div>
-        <p>From integration to insights — ShipSafe SDK works behind the scenes so your team can focus on the guest experience.</p>
+        <p>Your team integrates ShipSafe SDK and decides how your app shows its estimates to guests.</p>
       </div>
 
       <div class="steps reveal">
         <div class="step">
           <div class="step-num">01 · INTEGRATE</div>
           <h3>Integrate</h3>
-          <p>Add ShipSafe SDK to your existing passenger app. One dependency, minimal code, no new infrastructure required.</p>
+          <p>Add our Flutter SDK to your existing passenger app as one main dependency. Your team connects location permissions, port data, and screens, and we plan the integration with you. ShipSafe calculates routes on the phone, so these calculations don't need a separate server.</p>
         </div>
         <div class="step">
           <div class="step-num">02 · ACTIVATE</div>
           <h3>Activate</h3>
-          <p>The SDK activates automatically when passengers go ashore. It tracks return-to-ship ETAs and walking ETAs to excursion meeting points. Zero configuration per port.</p>
+          <p>Your app starts ShipSafe when it determines a passenger has gone ashore and sends the port data, all-aboard time, and location. While the app is open, ShipSafe estimates walking time back to the ship and to excursion meeting points.</p>
         </div>
         <div class="step">
-          <div class="step-num">03 · PROTECT</div>
-          <h3>Protect</h3>
-          <p>Passengers receive timely, escalating guidance back to the pier and to their excursion meeting points. The right message at the right time for clearer return and excursion timing decisions.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">04 · REPORT</div>
-          <h3>Report</h3>
-          <p>Post-voyage reporting can help teams review return patterns, close-call signals, and pilot learnings without overclaiming fleet-wide impact before pilot data exists.</p>
+          <div class="step-num">03 · GUIDE</div>
+          <h3>Guide</h3>
+          <p>While the app is open and sending location updates, it can show passengers increasingly urgent guidance back to the pier and walking-time estimates to excursion meeting points.</p>
         </div>
       </div>
     </div>
@@ -371,35 +367,35 @@
       <div class="reveal">
         <div class="eyebrow">Navigator Plus</div>
         <h2 style="margin-top:18px;">GoTime: excursion-aware navigation.</h2>
-        <p style="margin-top:18px; font-size:17px;">Passengers miss booked excursions because they underestimate walking time. GoTime tells them exactly when to leave — using the same offline routing pipeline that gets them back to the ship.</p>
+        <p style="margin-top:18px; font-size:17px;">Passengers can miss booked excursions by underestimating walking time. While the app is open, GoTime helps estimate when to leave, using the same offline routing as the walk back to the ship.</p>
 
         <div class="feature-list">
           <div class="item">
             <div class="icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 00-8 8c0 6 8 12 8 12s8-6 8-12a8 8 0 00-8-8z"/></svg></div>
             <div>
               <h3>Multi-Destination Tracking</h3>
-              <p>Track walking ETAs to multiple excursion meeting points simultaneously, alongside the pier. One SDK, every destination.</p>
+              <p>Track walking ETAs to multiple excursion meeting points set up by your app, alongside the pier.</p>
             </div>
           </div>
           <div class="item">
             <div class="icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a6 6 0 016 6v4l2 3H4l2-3V8a6 6 0 016-6z"/></svg></div>
             <div>
               <h3>Smart State Alerts</h3>
-              <p>Progresses from "on track" to "leave soon" to "it's go time" — escalating only when the passenger genuinely needs to start walking.</p>
+              <p>While the app is open, your app can show progress from "on track" to "leave soon" to "it's go time", based on estimated walking time.</p>
             </div>
           </div>
           <div class="item">
             <div class="icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg></div>
             <div>
               <h3>Intelligent Alert Priority</h3>
-              <p>Pier safety always wins. If a passenger needs to get back to the ship, pier alerts suppress excursion notifications automatically.</p>
+              <p>ShipSafe is designed to rank return-to-ship warnings ahead of excursion alerts. While the app is open, your team controls how those warnings appear and should give the return warning priority.</p>
             </div>
           </div>
           <div class="item">
             <div class="icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
             <div>
               <h3>Revenue Protection</h3>
-              <p>Every missed excursion is a refund request, a partner complaint, and a lost upsell opportunity. GoTime protects your ancillary revenue.</p>
+              <p>A missed excursion can mean a refund request, a partner complaint, and a lost opportunity. While the app is open, GoTime is designed to give passengers walking-time estimates to help them decide when to leave for their excursions.</p>
             </div>
           </div>
         </div>
@@ -450,7 +446,7 @@
           <div class="eyebrow">New &middot; Rendezvous</div>
           <h2 style="margin-top:18px;">Split up ashore. Regroup without signal.</h2>
         </div>
-        <p>Groups separate on port days. Rendezvous lets passengers set a meeting point and gives every phone offline walking guidance back to it, with no connectivity at any point. Built and in the SDK today; not yet in passengers' hands.</p>
+        <p>Groups separate on port days. With Rendezvous, now in testing, passengers can share a meeting point in person by QR code or short code. Each phone with the port data loaded can then estimate its own walking route back to that point offline. It is not yet in passengers' hands.</p>
       </div>
 
       <div class="features reveal">
@@ -466,7 +462,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.5-7 10-7c2.5 0 4.6 1 6.2 2.2M22 12s-3.5 7-10 7c-2.5 0-4.6-1-6.2-2.2"/><circle cx="12" cy="12" r="2"/></svg>
           </div>
           <h3>No Signal Required</h3>
-          <p>Airplane mode, no roaming, no Wi-Fi. Rendezvous runs on the same offline routing pipeline that guides passengers back to the ship, the one exercised in the Budapest field test.</p>
+          <p>Once the port data is loaded and the meeting point is shared, Rendezvous is designed to guide passengers without roaming or Wi-Fi. It uses the same offline routing pipeline as return-to-ship guidance.</p>
         </div>
         <div class="feature">
           <div class="feature-icon">
@@ -486,9 +482,9 @@
       <div class="section-head reveal">
         <div>
           <div class="eyebrow">In Active Development</div>
-          <h2 style="margin-top:18px;">Embedded Intelligence: guidance that thinks ahead.</h2>
+          <h2 style="margin-top:18px;">Embedded Intelligence: rules-based guidance, in testing</h2>
         </div>
-        <p>A countdown treats every passenger the same. ShipSafe Embedded Intelligence estimates whether this passenger, at this pace, from this spot, can still make it back, and updates its guidance as they move. It runs on the device and works offline, like everything else in the SDK. In active development.</p>
+        <p>A countdown treats every passenger the same. ShipSafe's rules-based guidance is designed to estimate, from the passenger's pace and location, whether there is still time to make it back. The current preview runs on the device with port data already loaded. In testing.</p>
       </div>
     </div>
   </section>
@@ -528,7 +524,7 @@
           </div>
         </div>
         <div class="field-note">
-          Two layers were exercised in one walk. The back-to-ship escalation alert fired at the configured buffer threshold, and the GoTime excursion-aware layer guided the tester to the meeting point in a city neither the tester nor the device had previously used. <strong>A timer tells passengers when. ShipSafe shows whether they can still make it back.</strong>
+          Two layers were exercised in one walk. The back-to-ship escalation alert fired at the configured buffer threshold, and the GoTime excursion-aware layer guided the tester to the meeting point in a city neither the tester nor the device had previously used. <strong>A timer tells passengers when. ShipSafe estimates whether they have time to make it back.</strong>
         </div>
       </div>
 
@@ -543,7 +539,7 @@
         <div class="prev-field-test-eyebrow">Earlier field test</div>
         <a href="/blog/2026-03-15-field-test-ocho-rios/" class="prev-field-test-card">
           <div class="prev-field-test-img">
-            <img src="assets/field-test/side_by_side_comparison.png" alt="Google Maps 13 min vs ShipSafe 15 min — head-to-head comparison from the Ocho Rios test" loading="lazy">
+            <img src="assets/field-test/side_by_side_comparison.png" alt="Individual Ocho Rios walk, February 2026: Google Maps shows 13 minutes and the ShipSafe test app shows 15 minutes." loading="lazy">
           </div>
           <div class="prev-field-test-body">
             <div class="prev-field-test-meta">Ocho Rios, Jamaica &middot; February 2026</div>
@@ -561,8 +557,9 @@
     <div class="container">
       <div class="section-head center reveal">
         <div class="eyebrow">Plans</div>
-        <h2>Plans built for your fleet.</h2>
-        <p>Three tiers designed for different operational needs. Every plan includes offline routing, escalating alerts, and growing port coverage.</p>
+        <h2>Plans in development for cruise lines.</h2>
+        <p><strong>These tiers and their listed features are planned. ShipSafe SDK is in testing.</strong></p>
+        <p>Three tiers planned for different operational needs. ShipSafe is in testing; each proposed tier includes offline routing and escalating alerts while the app is open, for ports we have prepared.</p>
       </div>
 
       <div class="plans reveal">
@@ -570,11 +567,11 @@
           <div class="plan-name">Core</div>
           <div class="plan-desc">Departure Safety Essentials</div>
           <ul>
-            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Accurate offline walking ETAs</span></li>
-            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Departure alert notifications</span></li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Offline Walking Time Estimates</span></li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Departure alert states your app can display while the app is open</span></li>
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Bearing to ship (compass direction)</span></li>
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Pace-adjusted timing</span></li>
-            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Growing port coverage</span></li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Walking data for prepared ports</span></li>
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Standard support</span></li>
           </ul>
           <a class="btn ghost" href="mailto:info@shipsafesdk.com?subject=ShipSafe%20SDK%20Demo%20Request">Schedule a Demo</a>
@@ -588,10 +585,9 @@
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Everything in Core</span></li>
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Offline route-aware walking guidance</span></li>
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Escalating smart alerts</span></li>
-            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Self-healing GPS tracking</span></li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Filtered Location Readings</span></li>
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Route-aware ETA</span></li>
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Priority support</span></li>
-            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Wrong-way detection alerts</span></li>
           </ul>
           <a class="btn accent" href="mailto:info@shipsafesdk.com?subject=ShipSafe%20SDK%20Demo%20Request">Schedule a Demo</a>
         </div>
@@ -609,7 +605,7 @@
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Multi-destination walking ETAs</span></li>
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Excursion departure alerts</span></li>
             <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Offline walking guidance to meeting points</span></li>
-            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Ashore engagement analytics</span></li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg><span>Ashore engagement analytics (concept in development; not part of an initial pilot)</span></li>
           </ul>
           <a class="btn ghost" href="mailto:info@shipsafesdk.com?subject=ShipSafe%20SDK%20Demo%20Request">Schedule a Demo</a>
         </div>
@@ -630,14 +626,14 @@
             <img src="assets/logo.png" alt="ShipSafe SDK">
             <span>ShipSafe</span><span class="sdk-tag">SDK</span>
           </a>
-          <p>Passenger safety infrastructure for cruise lines. Offline, accurate, automatic.</p>
+          <p>Return-to-ship timing estimates for cruise lines. In testing, with on-device routing for prepared ports.</p>
         </div>
         <div>
           <h4>Product</h4>
           <ul>
             <li><a href="#problem">Problem</a></li>
             <li><a href="#solution">Solution</a></li>
-            <li><a href="/return-to-ship-safety/">Return-to-Ship Safety</a></li>
+            <li><a href="/return-to-ship-safety/">Return-to-Ship Timing</a></li>
             <li><a href="#how-it-works">How It Works</a></li>
             <li><a href="/gotime/">GoTime</a></li>
             <li><a href="#rendezvous">Rendezvous</a></li>
@@ -668,7 +664,7 @@
       </div>
       <div class="footer-bottom">
         <span>© 2026 ShipSafe SDK. All rights reserved. &nbsp;|&nbsp; Founded by <a href="mailto:info@shipsafesdk.com" style="color:var(--ink-dim); text-decoration:underline; text-underline-offset:3px;">Kali McCarthy</a></span>
-        <span class="mono" style="font-size:11px;">Protected by multiple pending U.S. patent applications.</span>
+        <span class="mono" style="font-size:11px;">Patent pending.</span>
       </div>
     </div>
   </footer>
