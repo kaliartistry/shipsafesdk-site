@@ -940,6 +940,7 @@ p  { color: var(--ink-dim); }
 }
 @media (min-width: 921px) { #how-it-works .steps { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 920px) { .steps { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 541px) and (max-width: 920px) { #how-it-works .steps > .step:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (max-width: 540px) { .steps { grid-template-columns: 1fr; } }
 
 .step {
