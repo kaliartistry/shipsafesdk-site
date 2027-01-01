@@ -938,6 +938,7 @@ p  { color: var(--ink-dim); }
   border-radius: var(--radius-lg);
   overflow: hidden;
 }
+@media (min-width: 921px) { #how-it-works .steps { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 920px) { .steps { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 540px) { .steps { grid-template-columns: 1fr; } }
 
